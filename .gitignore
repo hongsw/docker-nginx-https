@@ -1,0 +1,27 @@
+# 환경 변수
+.env
+
+# SSL 인증서 및 키
+certbot/conf/*
+certbot/www/*
+nginx/ssl/*
+
+# Let's Encrypt
+*.pem
+
+# 로그
+*.log
+logs/
+
+# Docker
+.docker/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
